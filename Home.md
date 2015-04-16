@@ -7,3 +7,5 @@ Welcome to the iwcs2015.github.io wiki!
 * [[Ethics in Computational Semantics]]
 
 * [[Hackathon]]
+
+* [[Next IWCS]]
