@@ -1,7 +1,7 @@
 Participants
 
-Max Kisselew
-Sara Veldhoen
+Max Kisselew,
+Sara Veldhoen,
 Liliana Mamani Sanchez
 
 
