@@ -9,3 +9,5 @@ Welcome to the iwcs2015.github.io wiki!
 * [[Hackathon]]
 
 * [[Next IWCS]]
+
+* [[Killer-apps-for-semantics]]
