@@ -16,6 +16,4 @@ One case a researcher could have more power over use of technology is when a sci
 
 The realization that in research ultimately everything comes to money is disheartening. Even in theoretical research, the impact of it should be formulated in terms of impact in society and if the research could lead to profitable technology if the scientist wishes to have chances to get funding for his/her research.
 
-In many cases, research is lead by the interest companies may have in potential applications.
-Research with a promising industrial impact gets more funding.
 
