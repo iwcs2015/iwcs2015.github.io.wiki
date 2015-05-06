@@ -16,6 +16,7 @@ Ideas for things that could be killer apps, especially wrt incrementality:
 * humor processing
 * misinformation and disinformation detection
 * rumor analysis (twitter, reddit)
+* interactive tutors
 * language learning
 * writing feedback
 * sentiment analysis
@@ -34,9 +35,13 @@ Apps for situation entities?
 * evaluate propaganda vs. "true" information (and also uptake of propaganda)
 * summarization (esp. personalized summarization)
 * biomedical informatics -- processing of electronic health records
-* legal analysis (legal texts as generic information, case law as events), jurisdictions
+* legal analysis (legal texts as generic information, case law as events), collecting jurisdiction and organizing it in a way that is accessible to lawyers
 * argumentation mining
 * building kind-based vs. individual-based descriptions (in the form of vectors)
 * reference (linking back to robotics) -- static vs. dynamic features
+* DARPA is funding work on detecting events that lead to civil unrest
+* US music and movie industries have a consortium to detect piracy on the web
+  * ... seems like a case where shallow methods are a better match
+* 
 
 Boxer, DELPH-IN --> systems getting close to full, unrestricted semantic parsing
