@@ -8,24 +8,35 @@ Previously-imagined killer apps that haven't turned out to be, at least not yet:
 Ideas for things that could be killer apps, especially wrt incrementality:
 * cognitive analysis/modeling
 * anything in robotics (e.g. robot-human interaction, also instructions to robots)
-[abstract away from speech processing, timing issues]
+ Roboticists tend to shy away from speech-based interfaces, because they think it's too hard.  Incremental processing is key to natural turn-taking.  Nearer term it may be more fruitful to show the benefits of semantic processing in text-based systems without the pressure for natural timing.
 * game development (non-player character speech, for example)
 * speech recognition/understanding in general
-* personal assistants (mining personal data for assistance)
+* personal assistants (mining personal data for assistance e.g. Google Now)
+* dialogue/feedback for home assistants (e.g. Amazon Echo) -- incrementality especially important
 * humor processing
 * misinformation and disinformation detection
 * rumor analysis (twitter, reddit)
-* dialogue/feedback for home assistants (e.g. Amazon Echo) -- incrementality especially important
 * language learning
 * writing feedback
+* sentiment analysis
 
-And what about apps for situation entities?
+Intro to work on situations:
+* Grows out of work by Carlotta Smith
+* Level of analysis below a whole text
+* Think of a document as a series of passages of text that have different functions
+  * narrative
+  * informative
+* Smith looked into the linguistic correlates in different kinds of text passages and found different distributions of clause types.
+  * Narratives have lots of events and states, with linear passage of time
+  * Argumentative text tends to have more generic statements
+
+Apps for situation entities?
 * evaluate propaganda vs. "true" information (and also uptake of propaganda)
 * summarization (esp. personalized summarization)
 * biomedical informatics -- processing of electronic health records
-* legal analysis (legal texts as generic information, case law as events), jurasdictions
+* legal analysis (legal texts as generic information, case law as events), jurisdictions
 * argumentation mining
 * building kind-based vs. individual-based descriptions (in the form of vectors)
 * reference (linking back to robotics) -- static vs. dynamic features
 
-Boxer, DELFIN --> systems getting close to full, unrestricted semantic parsing
+Boxer, DELPH-IN --> systems getting close to full, unrestricted semantic parsing
